@@ -1,0 +1,1 @@
+Optional public voice recordings only. Set the actual paths in settings.js after placing approved takes here. The browser preview uses supported British voices and falls back to transcripts. Do not put private recordings here.
