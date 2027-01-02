@@ -1,4 +1,0 @@
-# Pre-launch: crawl permitted to read the per-page noindex directives.
-User-agent: *
-Disallow:
-# No sitemap advertised until explicit production launch approval.
